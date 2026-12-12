@@ -1,7 +1,7 @@
 # mini-agents
 
 [![npm version](https://img.shields.io/npm/v/@ordeal/mini-agents.svg)](https://www.npmjs.com/package/@ordeal/mini-agents)
-[![CI](https://github.com/rwzdk/mini-agents/actions/workflows/ci.yml/badge.svg)](https://github.com/rwzdk/mini-agents/actions/workflows/ci.yml)
+[![CI](https://github.com/MindOfqc/mini-agents/actions/workflows/ci.yml/badge.svg)](https://github.com/MindOfqc/mini-agents/actions/workflows/ci.yml)
 
 **零依赖的 TypeScript 多智能体编排库**：Agent 循环、工具调用、`pipeline` / `supervisor` 两种编排模式，全部核心逻辑约 500 行可读源码。注入任意 LLM 客户端（内置 OpenAI 兼容实现，或测试用的 Mock）。
 
